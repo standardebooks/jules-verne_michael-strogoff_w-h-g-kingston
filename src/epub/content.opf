@@ -78,7 +78,7 @@
 		<dc:contributor id="translator">W. H. G. Kingston</dc:contributor>
 		<meta property="file-as" refines="#translator">Kingston, W. H. G.</meta>
 		<meta property="schema:alternateName" refines="#translator">William Henry Giles Kingston</meta>
-		<link href="https://en.wikipedia.org/wiki/W.H.G._Kingston" refines="#translator" rel="schema:sameAs"/>
+		<link href="https://en.wikipedia.org/wiki/William_Henry_Giles_Kingston" refines="#translator" rel="schema:sameAs"/>
 		<link href="https://id.loc.gov/authorities/names/n50048535.html" refines="#translator" rel="schema:sameAs"/>
 		<meta property="role" refines="#translator" scheme="marc:relators">trl</meta>
 		<dc:contributor id="artist">Vasily Surikov</dc:contributor>
